@@ -1,0 +1,115 @@
+# =========================
+# SECURITY / SECRETS
+# =========================
+.env
+.env.*
+*.env
+!.env.example
+!.env.*.example
+
+credentials.json
+secret.json
+secrets.json
+service-account.json
+firebase-adminsdk*.json
+google-services.json
+GoogleService-Info.plist
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+key.properties
+
+# =========================
+# BACKEND / PYTHON
+# =========================
+PFE2026-backend/venv/
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Backend backups / DB
+PFE2026-backend/backups/
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.backup
+*.dump
+
+# =========================
+# FRONTEND / NODE / REACT
+# =========================
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# MOBILE / FLUTTER / ANDROID
+# =========================
+local.properties
+**/local.properties
+mz_livreur_app/.dart_tool/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+coverage/
+**/build/
+.gradle/
+**/.gradle/
+
+# =========================
+# IDE / SYSTEM
+# =========================
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# =========================
+# LOGS / RUNTIME
+# =========================
+*.log
+*.err.log
+*.out
+*.pid
+
+# =========================
+# ARCHIVES / MEDIA
+# =========================
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.mp4
+*.mov
+*.webm
+*.avi
+*.mkv
+
+# Local assistant/tooling state
+.agents/
+.codex/
+skills-lock.json
